@@ -1,0 +1,28 @@
+# Secrets — never commit
+.env
+**/.env
+*.local.env
+.env.*
+# ...but keep the template
+!.env.example
+!**/.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Local runtime data (videos, transcripts, DB, logs) — never commit
+backend/data/
+backend/logs/
+
+# Frontend build output
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Third-party tool runtime
+tools/crawlercli/node_modules/

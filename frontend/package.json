@@ -1,0 +1,1 @@
+{"type":"module","scripts":{"dev":"vite --configLoader native","build":"tsc -b && vite build --configLoader native"},"dependencies":{"@vitejs/plugin-react":"latest","axios":"latest","react":"latest","react-dom":"latest","react-router-dom":"latest","vite":"latest"},"devDependencies":{"@types/react":"latest","@types/react-dom":"latest","typescript":"latest"}}

@@ -1,0 +1,13 @@
+{
+  "name": "short-video-workflow-crawler-runtime",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pinned local runtime for Douyin metadata collection.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "postinstall": "node apply-local-patches.cjs"
+  },
+  "dependencies": {
+    "@rlwb/crawlercli": "0.2.3"
+  }
+}

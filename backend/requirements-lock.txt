@@ -1,0 +1,16 @@
+# Install PyTorch CUDA wheels first:
+# python -m pip install torch==2.10.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.10.0+cu128
+torchaudio==2.10.0+cu128
+funasr==1.4.3
+modelscope==1.39.1
+numpy==1.26.4
+scipy==1.13.1
+librosa==0.10.2.post1
+fastapi==0.115.6
+uvicorn==0.34.0
+SQLAlchemy==2.0.36
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+httpx==0.28.1
